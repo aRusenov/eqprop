@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #1a1a1a;
+  color: #eeeeee;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.header {
+  padding: 15px 20px;
+  background: #222;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.status-badge.online { background: #2e7d32; color: #fff; }
+.status-badge.offline { background: #c62828; color: #fff; }
+
+.main-container {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 320px;
+  background: #252525;
+  border-right: 1px solid #333;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.canvas-container {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.btn:hover { background: #43a047; }
+.btn:disabled { background: #555; cursor: not-allowed; color: #888; }
+.btn-clear { background: #f44336; margin-left: 10px; }
+.btn-clear:hover { background: #e53935; }
+
+.btn-group {
+  display: flex;
+}
+.btn-group .btn { flex: 1; }
+
+.sequence-container {
+  flex: 1;
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.sequence-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.digit-card {
+  background: #000;
+  border: 1px solid #444;
+  border-radius: 4px;
+  padding: 5px;
+  text-align: center;
+}
+
+.digit-card img {
+  width: 100%;
+  max-width: 100px;
+  image-rendering: pixelated;
+}
+
+.digit-label {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 5px;
+}
+
+.center-panel {
+  flex: 1;
+  position: relative;
+  background: #111;
+}
+
+.plotly-container {
+  width: 100%;
+  height: 100%;
+}
+
+.overlay-metrics {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.7);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+.overlay-metrics h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  color: #4caf50;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.metric-label { color: #aaa; }
+.metric-val { font-family: monospace; font-weight: bold; }
+
+.instructions {
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.4;
+}
